@@ -1,3 +1,11 @@
+Using Docker 1.12's swarm mode you can create a properly scalable cluster that has these features:
+
+* Proper minimum number of master nodes
+* Proper minimum number of data nodes
+* Master nodes distinct from data nodes
+* Dedicate gateway nodes to enable HTTP access
+* Two gateway nodes to enable rolling upgrades with zero downtime
+
 ```
 docker network create \
   --driver overlay \
