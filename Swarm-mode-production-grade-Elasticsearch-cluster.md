@@ -3,7 +3,7 @@ Using Docker 1.12's swarm mode you can create a properly scalable cluster that h
 * Proper minimum number of master nodes
 * Proper minimum number of data nodes
 * Master nodes distinct from data nodes, so each type can be scaled appropriately. *You'll tend to have a very large number of data nodes*
-* Dedicate gateway nodes to enable HTTP access
+* Dedicated gateway nodes to enable HTTP access
 * Two gateway nodes to enable rolling upgrades with zero downtime
 
 ```
