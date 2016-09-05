@@ -25,7 +25,8 @@ docker service create \
 docker service create \
   --name es_data \
   --network es \
-  --replicas 2 \
+  --replicas 3 \
+  --update-delay 2m \
   --env TYPE=DATA \
   --env DISCOVER_TRANSPORT_IP=eth0 \
   --env UNICAST_HOSTS=es_master \
