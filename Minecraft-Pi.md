@@ -20,6 +20,7 @@ $ curl https://github.com/zhuowei/RaspberryJuice/raw/master/jars/raspberryjuice-
 ```
 
 ### Docker-Compose
+Docker compose setup is done with file `docker-compose.yml`:
 
 ```yaml
 minecraft-server:
