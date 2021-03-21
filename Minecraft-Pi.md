@@ -24,7 +24,7 @@ Docker compose setup is done with file `docker-compose.yml`:
 
 ```yaml
 minecraft-server:
-  image: "itzg/minecraft-server"
+  image: "itzg/minecraft-server:multiarch"
   container_name: "mc-pi"
 
   ports:
