@@ -1,1 +1,1 @@
-Welcome to the dockerfiles wiki!
+Welcome to the Minecraft Server Docker Image wiki!
